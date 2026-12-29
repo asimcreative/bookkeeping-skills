@@ -1,0 +1,22 @@
+{
+  "name": "bookkeeping-skills",
+  "version": "1.0.0",
+  "description": "Bookkeepers and owners who want reconciled books, a steady month-end close and a clean handoff to the accountant. 20 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/bookkeeping-skills/",
+  "repository": "https://github.com/asimcreative/bookkeeping-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "bookkeeping",
+    "accounting",
+    "bank-reconciliation"
+  ]
+}

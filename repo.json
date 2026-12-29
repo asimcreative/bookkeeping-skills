@@ -1,0 +1,26 @@
+{
+  "name": "bookkeeping-skills",
+  "title": "Bookkeeping Skills",
+  "headline": "bookkeepers and owners who want reconciled books, a steady month-end close and a clean handoff to the accountant",
+  "description": "Agent skills for bookkeeping, bank reconciliation and month-end close",
+  "intro": "Bookkeeping Skills is a free, open-source collection of 20 agent skills for recording transactions, reconciling accounts, closing the month and handing clean books to an accountant. Each skill is a SKILL.md file that teaches an AI agent one bookkeeping job step by step, with checks, worked examples and the questions to ask before changing anything. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For small business owners who keep their own books, freelance and in-house bookkeepers, and anyone catching up on months of uncoded transactions. You get a chart of accounts that fits the business, bank and card reconciliations that balance to the cent, accruals, payroll and asset entries done the standard way, a repeatable month-end checklist and a year-end pack your accountant can use without redoing the work.",
+  "notice": "These skills are for bookkeeping process and education. They are not tax, legal or accounting advice. Tax rules, rates and record-keeping duties differ by country and change over time, so confirm them with the official source or a qualified accountant.",
+  "accent": "#1f4e5f",
+  "category": "productivity",
+  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "bookkeeping", "accounting", "bank-reconciliation", "month-end-close", "chart-of-accounts", "double-entry", "journal-entries", "accounts-payable", "accounts-receivable", "small-business", "payroll", "sales-tax", "vat"],
+  "tryFirst": [
+    { "problem": "My books do not match the bank and I cannot find the difference", "skill": "bank-reconciliation" },
+    { "problem": "I have a year of uncategorised transactions and the accountant wants clean books", "skill": "books-cleanup" },
+    { "problem": "I need a checklist so every month closes the same way", "skill": "month-end-close" },
+    { "problem": "I paid a business bill with my personal card and do not know how to record it", "skill": "owner-equity-transactions" },
+    { "problem": "Tax season is coming and I do not know what to send my accountant", "skill": "accountant-handoff-pack" }
+  ],
+  "faq": [
+    { "q": "What is the difference between bookkeeping and accounting?", "a": "Bookkeeping is recording and checking the day-to-day transactions so the ledger is complete and reconciled. Accounting builds on that: preparing financial statements, making judgement calls on adjustments, tax returns and advice. These skills cover the bookkeeping side and tell you when to ask an accountant." },
+    { "q": "How often should I reconcile my bank account?", "a": "At least once a month, against each statement, and before any report or tax return is prepared. Busy accounts are easier to keep right if transactions are coded weekly and reconciled monthly." },
+    { "q": "Should my business use cash or accrual basis?", "a": "Cash basis records income and costs when money moves; accrual basis records them when they are earned or incurred. Which one a business may use for tax depends on the country and the size of the business, so ask your accountant. Many owners use accrual for monthly reports because it shows results more fairly." },
+    { "q": "What is a suspense account and is it bad to have one?", "a": "A suspense account holds amounts that cannot be coded yet. It is fine as a short-term holding place, but it should be empty or fully explained at every month-end. A growing suspense balance usually hides errors." },
+    { "q": "Can an AI agent do my bookkeeping without me checking it?", "a": "No. These skills have the agent draft codings, reconciliations and entries and then wait for your approval before posting or changing anything. You stay responsible for the books, and your accountant should review anything that affects tax." }
+  ]
+}
