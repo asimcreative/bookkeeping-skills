@@ -1,10 +1,10 @@
 ---
 name: receipt-and-document-filing
-description: Sets up a simple system for collecting, naming, storing and linking receipts, bills, invoices and statements so every transaction has its source document, missing receipts are chased monthly and records are kept for as long as local law requires. Use when someone asks "how should I organise receipts", "lost a receipt", "where do I keep bills", "document retention", "naming convention for invoices", "going paperless", or the accountant keeps asking for missing paperwork.
+description: Sets up a simple system for collecting, naming, storing and linking receipts, bills, invoices and statements so every transaction has its source document, missing receipts are chased each month, and records are kept as long as local law requires. Use when someone asks "how should I organise receipts", "I lost a receipt", "how long to keep business records", "naming convention for invoices", "going paperless with receipts", or the accountant keeps asking for missing paperwork.
 license: MIT
 ---
 
-# Receipt and Document Filing
+# Organise Business Receipts and Records
 
 A transaction without a source document is a claim the business cannot prove. Tax authorities, auditors, lenders and buyers of a business all ask for the documents behind the numbers. This skill sets up a filing routine that is light enough to keep up, and a monthly check that finds missing papers while people still remember what they were.
 

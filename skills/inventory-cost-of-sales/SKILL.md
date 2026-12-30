@@ -1,10 +1,10 @@
 ---
 name: inventory-cost-of-sales
-description: Records stock and cost of goods sold for a small product business, choosing between periodic and perpetual methods, booking purchases, freight and duties into stock, adjusting to the stock count, writing down damaged or obsolete items and checking gross margin looks right. Use when someone asks "how do I record inventory", "cost of goods sold entry", "stock count adjustment", "gross margin looks wrong", "landed cost in the books", "write off damaged stock", or sells physical products and their profit swings month to month.
+description: "Records inventory and cost of goods sold for a small product business: choosing periodic or perpetual tracking, putting freight and duties into stock cost, adjusting to the stock count, writing down damaged or obsolete stock and checking gross margin. Use when someone asks \"how do I record inventory\", \"cost of goods sold journal entry\", \"how to calculate COGS\", \"stock count adjustment\", \"gross margin looks wrong\", \"landed cost\", \"write off damaged stock\", or sells physical products and profit swings month to month."
 license: MIT
 ---
 
-# Inventory and Cost of Sales
+# Inventory and Cost of Goods Sold (COGS)
 
 When a business sells physical goods, the cost of those goods is not an expense when they are bought. It becomes an expense when they are sold. Until then, the goods are an asset: inventory. Getting this wrong is why product businesses see huge losses in the month they restock and huge profits the month after. This skill sets up a method that fits the business and the monthly entries that keep stock and margin honest.
 
@@ -58,7 +58,7 @@ After posting, compute gross margin: (sales - cost of sales) / sales. Compare wi
 | Margin moves | Likely cause |
 | --- | --- |
 | Sharp drop in a restock month | Purchases expensed without the closing stock adjustment |
-| Sharp rise | Stock count too high, or sales posted with no cost |
+| Sharp rise | Stock count too high, count valued at selling price instead of cost, or sales posted with no cost |
 | Drifts down slowly | Rising supplier prices, discounts, or growing shrinkage |
 | Negative | Missing sales, or a purchase posted twice |
 

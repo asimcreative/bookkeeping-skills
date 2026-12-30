@@ -1,10 +1,10 @@
 ---
 name: chart-of-accounts-setup
-description: Designs or tidies a chart of accounts for a small business so every transaction has one obvious home, the reports answer the owner's real questions and the accountant can map it to the tax return. Covers numbering, account types, sub-accounts, what not to create and how to merge or retire accounts safely. Use when someone asks "set up my chart of accounts", "what accounts do I need", "my chart of accounts is a mess", "should this be a separate account", or is starting books for a new business.
+description: "Designs or tidies a small business chart of accounts so every transaction has one obvious home, the reports answer the owner's questions and the accountant can map it to the tax return: numbering, account types, accounts versus tags, and merging or retiring accounts safely. Use when someone asks \"set up my chart of accounts\", \"chart of accounts for a small business\", \"what accounts do I need\", \"my chart of accounts is a mess\", \"should this be a separate account\", or is starting books for a new business."
 license: MIT
 ---
 
-# Chart of Accounts Setup
+# Chart of Accounts Setup for a Small Business
 
 The chart of accounts is the list of buckets every transaction lands in. A good one is short, boring and stable. A bad one has three accounts for the same thing, no home for common items, and a pile of entries in "Miscellaneous". This skill builds a chart that fits the business, not a generic template with two hundred lines nobody uses.
 
@@ -20,9 +20,9 @@ Ask these before proposing a single account. The answers change the design.
 - What questions does the owner want the reports to answer? "Which service line makes money" is a reason for separate income accounts or a tracking tag. "How much do we spend on software" is a reason for one software account.
 - Is there an existing chart with history in it? If so, this is a tidy-up, and the rules in "Changing a chart that has history" apply.
 
-## The five sections
+## The five account types
 
-Every chart has the same five types. Keep them in this order and in separate number ranges so a person can tell the type from the number.
+Every chart is built from the same five types: assets, liabilities, equity, income and expenses. Cost of sales and other income or expense are parts of income and expenses that many charts give their own number range. Keep them in this order and in separate number ranges so a person can tell the type from the number.
 
 ```text
 1000-1999  Assets        what the business owns or is owed

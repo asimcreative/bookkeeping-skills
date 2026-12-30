@@ -1,10 +1,10 @@
 ---
 name: owner-equity-transactions
-description: Records money moving between owners and the business correctly for the legal form, covering contributions, drawings, director loans, dividends, personal expenses paid by the business and business costs paid personally, and keeps those balances clear for the accountant. Use when someone asks "how do I record owner draws", "I paid a business expense with my personal card", "owner contribution", "director loan account", "personal expense on the business account", "should I pay myself a salary or a draw", or the equity section of the balance sheet makes no sense.
+description: "Records money moving between owners and the business the right way for the legal form: owner contributions, owner draws, director loan accounts, dividends, personal expenses paid by the business and business costs paid personally. Use when someone asks \"how do I record owner draws\", \"I paid a business expense with my personal card\", \"owner contribution journal entry\", \"director loan account\", \"personal expense on the business account\", \"salary or owner draw\", or the equity section of the balance sheet makes no sense."
 license: MIT
 ---
 
-# Owner Equity Transactions
+# Owner Draws, Contributions and Director Loans
 
 Money moving between an owner and their business is the area where small business books most often go wrong, and where the tax effect of a mistake can be largest. The right entry depends on the legal form of the business and on local tax law, so this skill starts by finding those out, then records each kind of movement consistently. It does not advise on how an owner should pay themselves; that is a question for an accountant who knows the country and the person.
 
@@ -15,7 +15,7 @@ Ask. Do not assume from the name.
 - **Sole trader or sole proprietor.** The owner and the business are the same legal person. Money taken out is drawings, not wages or an expense. Money put in is a contribution.
 - **Partnership.** Similar, with a separate capital and drawings account for each partner.
 - **Company or corporation.** The business is a separate legal person. The owner can be paid as an employee or director through payroll, receive dividends, or lend money to or borrow from the company. Each has different tax and legal rules, and in many places borrowing from your own company has specific tax consequences.
-- **A business taxed in a special way** (some countries let small companies be taxed like partnerships, for example). The books may follow one form and the tax another. Ask the accountant.
+- **A business taxed in a special way** (for example, a US limited liability company may be taxed as a sole proprietorship, a partnership or a corporation, depending on its owners and elections). The books may follow one form and the tax another. Ask the accountant.
 
 ## Accounts to set up
 
@@ -42,7 +42,7 @@ Keep the receipt. Many owners forget these; ask about them every month, since th
 
 **Owner transfers money out to themselves, 2,000.**
 - Sole trader: debit drawings 2,000, credit bank 2,000. Not wages.
-- Company: ask what it is. Salary goes through payroll. A dividend needs to be declared under company law, usually with a record such as board minutes and enough distributable profit. Otherwise it is a loan to the director. Do not pick one; the accountant and owner decide.
+- Company: ask what it is. Salary goes through payroll. A dividend usually has to be formally declared, recorded (for example in board minutes) and paid only out of profits the local company law allows; check the record exists and the accountant agrees. Otherwise it is a loan to the director. Do not pick one; the accountant and owner decide.
 
 **Owner puts money in, 5,000.**
 - Sole trader: debit bank, credit contributions.

@@ -1,10 +1,10 @@
 ---
 name: sales-tax-tracking
-description: "Keeps sales tax, VAT or GST records ready for a return: right tax codes on every sale and purchase, a control account that ties to the tax report, payments to the authority booked as liability reductions, and a pre-filing check list. Gives no rates or rules from memory; it tells the agent to confirm them with the official source. Use when someone asks \"how do I record VAT\", \"sales tax payable doesn't match\", \"GST on purchases\", \"prepare for the tax return\", \"tax codes\", or the tax control account on the balance sheet looks wrong."
+description: "Keeps sales tax, VAT or GST records ready for the return: the right tax code on every sale and purchase, a tax control account that ties to the tax report, payments to the authority booked against the liability, and a pre-filing checklist. Gives no rates or rules from memory; it points to the official source. Use when someone asks \"how do I record VAT\", \"sales tax payable doesn't match\", \"GST on purchases\", \"VAT return checklist\", \"tax codes\", or the tax control account looks wrong."
 license: MIT
 ---
 
-# Sales Tax Tracking
+# Sales Tax, VAT and GST Tracking
 
 Sales tax, VAT and GST are money the business collects or pays on behalf of the tax authority. For a registered business, most of it should never touch profit at all. It sits in a control account until the return is filed and paid. This skill keeps that account clean so the return is built from the books and can be explained line by line. It does not give tax advice, rates or deadlines, because those depend on the country, the state or province, the product and the date.
 
@@ -25,7 +25,7 @@ Return filed:     the tax control balance for the period = amount due (or refund
 Payment made:     Debit tax control          Credit bank
 ```
 
-In VAT and GST systems, tax on purchases is often reclaimable and reduces the amount due. In most US-style sales tax systems, tax paid on purchases is part of the cost and is not reclaimed. Confirm which applies.
+In VAT and GST systems, tax on purchases is often reclaimable and reduces the amount due. In most US-style sales tax systems, tax paid on purchases is part of the cost and is not reclaimed. In those systems, goods bought for resale are usually bought without tax under a resale or exemption certificate, and a taxable purchase where the seller charged no sales tax may owe use tax instead. Confirm which applies, and ask the accountant how resale purchases and use tax are handled where the business is.
 
 ## Tax codes
 

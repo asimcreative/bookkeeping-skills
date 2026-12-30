@@ -1,10 +1,10 @@
 ---
 name: transaction-coding
-description: Records and categorises everyday transactions from bank feeds, card statements and receipts into the right accounts, with consistent rules, split lines, transfers matched and unclear items parked instead of guessed. Use when someone says "categorise my bank transactions", "code these expenses", "what account does this go to", "clear my bank feed", "record these receipts", or pastes a list of payments and wants them booked.
+description: Categorises everyday transactions from bank feeds, card statements and receipts into the right accounts, with consistent bank rules, split lines, transfers matched and unclear items parked with a question instead of guessed. Use when someone says "categorise my bank transactions", "code these expenses", "what account does this go to", "what category is this expense", "clear my bank feed", "record these receipts", or pastes a list of payments and wants them booked.
 license: MIT
 ---
 
-# Transaction Coding
+# Categorise Bank Transactions
 
 Most bookkeeping hours go into one task: taking each line from a bank or card feed and saying what it was. Done well, the reports mean something. Done fast and carelessly, the books look complete and are wrong in ways nobody sees until the accountant or a tax inspector does. This skill codes transactions with evidence, applies the same answer to the same thing every time, and refuses to guess.
 
@@ -37,7 +37,7 @@ Ask what the business got for the money, not who was paid. One vendor can sell m
 
 | Looks like | Usually is | Why |
 | --- | --- | --- |
-| Payment to the tax authority | Tax payable (liability) or owner drawings | Paying a tax already recorded reduces the liability; personal income tax is not a business expense for most sole traders |
+| Payment to the tax authority | Tax payable (liability), owner drawings, or the company's own income tax | Paying a tax already recorded (VAT, payroll tax) reduces the liability; a sole trader's personal income tax is usually drawings; a company's income tax goes to the accounts the accountant sets |
 | Loan payment | Loan principal plus interest expense | Only interest is an expense |
 | Payment processor deposit | Gross sales less fees | Record the full sale and the fee separately so income is not understated |
 | Refund from a supplier | Reduction of the original expense | Not income |

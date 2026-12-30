@@ -1,10 +1,10 @@
 ---
 name: accountant-handoff-pack
-description: Prepares a year-end or quarter-end pack for the outside accountant with reconciled books, a document index, schedules for every balance sheet account, a list of unusual items and open questions, so the accountant can work quickly and the owner pays for fewer hours. Use when someone asks "what does my accountant need", "year-end bookkeeping checklist", "prepare books for tax return", "send books to accountant", "accountant questions", or tax season is coming.
+description: "Builds a year-end bookkeeping pack for the outside accountant: reconciled books, a trial balance, schedules that prove every balance sheet account, a document index and a short list of unusual items and open questions. Use when someone asks \"what does my accountant need for year end\", \"year-end bookkeeping checklist\", \"prepare books for my tax return\", \"send my books to the accountant\", \"tax season checklist for small business\", or wants fewer follow-up questions from the accountant."
 license: MIT
 ---
 
-# Accountant Handoff Pack
+# Year-End Bookkeeping Pack for Your Accountant
 
 An accountant who receives a clean, reconciled set of books with supporting schedules can prepare accounts and tax returns quickly and with fewer questions. An accountant who receives a login and a box of receipts has to do the bookkeeping first, and the owner pays for it. This skill builds the pack: reconciled books, proof of each balance, and a short list of things only the accountant can decide.
 

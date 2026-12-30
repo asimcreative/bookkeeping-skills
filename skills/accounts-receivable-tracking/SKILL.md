@@ -1,10 +1,10 @@
 ---
 name: accounts-receivable-tracking
-description: "Keeps the customer side of the books true: invoices recorded once, receipts applied to the right invoice, credit notes instead of deletions, unapplied cash cleared and an aging report that matches the balance sheet, with a careful route for bad debts. Use when someone says \"who owes us money\", \"receivables aging\", \"apply customer payment\", \"unapplied payments\", \"write off a bad debt\", \"customer paid twice\", or the receivables balance looks wrong."
+description: "Keeps accounts receivable right: customer payments applied to the right invoice, credit notes instead of deleted invoices, unapplied cash and processor payouts cleared, an AR aging report that matches the balance sheet, and a careful route for writing off bad debts. Use when someone asks \"who owes us money\", \"accounts receivable aging report\", \"how to apply a customer payment\", \"unapplied payments\", \"write off a bad debt\", \"customer paid twice\", or the receivables balance looks wrong."
 license: MIT
 ---
 
-# Accounts Receivable Tracking
+# Accounts Receivable Tracking and Aging Review
 
 Accounts receivable is the money customers owe the business. In good books, the total on the balance sheet equals the sum of open invoices on the aging report, and each customer's balance is something you could send them without embarrassment. This skill is about the ledger, not about collection emails; it keeps the record right so any chasing is based on facts.
 
@@ -26,7 +26,7 @@ Accounts receivable is the money customers owe the business. In good books, the 
 ## Fixing invoices
 
 - Never delete or edit an invoice that was sent to the customer and is in a past period. Issue a credit note for the wrong part and a new invoice if needed. The trail matters to the customer, the accountant and the tax authority.
-- Many countries require sequential invoice numbers with no gaps and specific content on tax invoices. Check the local rule; do not reuse numbers.
+- Many VAT and GST systems require unique, sequential invoice numbers and specific content on tax invoices. Check the local rule with the tax authority; never reuse or skip numbers to cover a mistake.
 - Voiding an invoice in the current open period is usually fine if it was never sent. Confirm with the user.
 
 ## The monthly aging review

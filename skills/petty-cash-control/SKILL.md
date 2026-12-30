@@ -1,10 +1,10 @@
 ---
 name: petty-cash-control
-description: Sets up and runs a petty cash float with an imprest balance, vouchers for every payment, regular counts, top-ups recorded as transfers and a clear way to handle shortages, so small cash spending is recorded and controlled. Use when someone asks "how to record petty cash", "petty cash doesn't balance", "cash float", "petty cash voucher", "top up petty cash", "cash expenses with no receipt", or a shop or office spends cash from a drawer or tin.
+description: "Sets up and runs a petty cash float on the imprest system: a fixed float, a voucher for every payment, regular counts, top-ups recorded as transfers and a clear way to handle shortages, so small cash spending is recorded and controlled. Use when someone asks \"how to record petty cash\", \"petty cash journal entry\", \"petty cash doesn't balance\", \"petty cash voucher\", \"top up petty cash\", \"cash expenses with no receipt\", or a shop or office pays small costs from a cash tin."
 license: MIT
 ---
 
-# Petty Cash Control
+# Petty Cash: Imprest Float, Vouchers and Counts
 
 Petty cash is small, but it is real money in a drawer that anyone can take. Without a routine it becomes a cash expense nobody can explain, or an account in the books that never matches the tin. The standard fix is an imprest float: a fixed amount that is topped up to the same figure each time, with a voucher for every payment out.
 

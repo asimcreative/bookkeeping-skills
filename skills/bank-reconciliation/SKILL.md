@@ -1,10 +1,10 @@
 ---
 name: bank-reconciliation
-description: Reconciles a bank account to its statement for a period, finding missing, duplicated and wrong-amount entries, explaining every difference and leaving a reconciliation report a reviewer can tick. Use when someone says "reconcile my bank account", "my books don't match the bank", "the reconciliation is off by", "uncleared transactions", "bank rec", or needs month-end bank reconciliation done.
+description: Reconciles a bank account to its statement step by step, finding missing, duplicated and wrong-amount entries, explaining every difference to the cent and producing a bank reconciliation report a reviewer can tick. Use when someone says "reconcile my bank account", "how to do a bank reconciliation", "my books don't match the bank", "the reconciliation is off by", "outstanding cheques and deposits in transit", "bank rec", or needs the month-end bank reconciliation done.
 license: MIT
 ---
 
-# Bank Reconciliation
+# Bank Reconciliation, Step by Step
 
 A bank reconciliation proves that the bank balance in the books agrees with the bank's own record on a given date, and explains every item that differs. It is the single check that catches the most errors: missed transactions, duplicates, wrong amounts and payments that never cleared. A reconciliation that is "close enough" is not done.
 
@@ -46,9 +46,9 @@ Adjusted bank balance must equal adjusted book balance, to the cent.
 
 Work through these in order. Most differences are found by the first three.
 
-- **Difference divisible by 9.** Often a transposition: 54 typed as 45, a difference of 9. Look for amounts whose digits are swapped.
+- **Difference divisible by 9.** Often a transposition (54 typed as 45, a difference of 9) or a slipped decimal point (500.00 typed as 50.00, a difference of 450). Look for amounts with swapped digits or a misplaced decimal.
 - **Difference equals one transaction.** Search for that exact amount in both lists. It is a missing or extra item.
-- **Difference equals twice one transaction.** Something is entered on the wrong side: a receipt recorded as a payment.
+- **Difference equals twice one transaction.** Something is entered on the wrong side, such as a receipt recorded as a payment. Halve the difference and search for that amount.
 - **Opening balance moved.** Someone edited, deleted or back-dated an entry in a reconciled period. Compare this period's opening to the last report.
 - **Date cut-off.** A book entry dated the day after the statement end, or the other way round.
 - **Duplicates from the feed.** Bank feeds sometimes import a line twice, or a manually entered transaction and the feed line are both kept.

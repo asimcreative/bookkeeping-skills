@@ -1,10 +1,10 @@
 ---
 name: fixed-asset-register
-description: "Builds and maintains a fixed asset register: deciding what to capitalise under the business's policy, recording cost and useful life, running monthly depreciation, and handling disposals, write-offs and assets bought on finance, so the balance sheet matches the register. Use when someone asks \"should I expense or capitalise this\", \"depreciation schedule\", \"fixed asset register\", \"sold a company car\", \"how to record a laptop purchase\", or the equipment balance on the balance sheet cannot be explained."
+description: "Builds and keeps a fixed asset register: deciding whether to capitalise or expense under the business's policy, recording cost and useful life, running straight-line depreciation each month, and recording disposals, write-offs and assets bought on finance so the balance sheet matches the register. Use when someone asks \"should I expense or capitalise this\", \"depreciation schedule\", \"fixed asset register template\", \"how to record a laptop purchase\", \"sold a company car\", \"gain or loss on disposal\", or the equipment balance cannot be explained."
 license: MIT
 ---
 
-# Fixed Asset Register
+# Fixed Asset Register and Depreciation Schedule
 
 A fixed asset is something the business buys to use for more than a year: a laptop, machinery, a vehicle, furniture, a fit-out. Its cost goes on the balance sheet and is spread over its useful life by depreciation. The register is the list that proves the equipment and accumulated depreciation balances. Without one, nobody knows what the numbers are made of, and disposals are recorded wrong.
 
@@ -67,7 +67,7 @@ A vehicle on a loan is an asset bought with borrowed money: the asset goes in th
 
 ## Annual check
 
-Once a year, check the register against reality. Is each asset still there and in use? Anything lost, broken or given to an employee needs a disposal. Fully depreciated assets still in use stay on the register at zero net book value until they are disposed of.
+Once a year, check the register against reality. Is each asset still there and in use? Anything lost, broken or given to an employee needs a disposal. Fully depreciated assets still in use stay on the register at zero net book value (or at their residual value) until they are disposed of. Do not keep depreciating them below that.
 
 ## Approval
 
