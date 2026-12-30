@@ -1,6 +1,6 @@
 ---
 name: payroll-journal-entries
-description: "Records payroll in the books from the payroll report: gross wages, employee deductions, employer taxes and contributions, net pay, and the later payments to staff, tax authorities and pension or benefit providers, so the payroll liability accounts clear to zero. Use when someone asks \"how do I record payroll\", \"payroll journal entry\", \"payroll liabilities don't clear\", \"wages and withholding entry\", \"net pay vs gross pay in the books\", or a payroll service's reports need posting to the ledger."
+description: "Records payroll in the books from the payroll report: gross wages, employee deductions, employer taxes and contributions, net pay, and the later payments to staff, tax authorities and pension providers, so payroll liability accounts clear to zero. Use when someone asks \"how do I record payroll\", \"payroll journal entry\", \"payroll liabilities don't clear\", \"gross vs net pay in the books\", \"wages and withholding entry\", or needs a payroll service's reports posted to the ledger."
 license: MIT
 ---
 

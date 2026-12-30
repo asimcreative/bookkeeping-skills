@@ -1,10 +1,10 @@
 ---
 name: journal-entry-writer
-description: Writes correct double-entry journal entries with debits, credits, dates, memos and support, including adjusting, correcting and reversing entries, and explains each one in plain words. Use when someone asks "what is the journal entry for", "debit or credit", "how do I record this", "fix a wrong entry", "reverse a journal", or needs a manual entry for something the bank feed cannot capture.
+description: Writes correct double-entry journal entries with debits, credits, dates, memos and support, including adjusting, correcting and reversing entries, and explains each one in plain words. Use when someone asks "what is the journal entry for", "is this a debit or a credit", "how do I record this transaction", "fix a wrong journal entry", "reverse a journal", "adjusting entries", or needs a manual entry for something the bank feed cannot capture.
 license: MIT
 ---
 
-# Journal Entry Writer
+# Journal Entries: Debits, Credits and Corrections
 
 A journal entry is the basic unit of the books: at least two lines, debits equal credits, a date and a reason. Most transactions are created by the software from invoices, bills and bank lines. Manual journals are for everything else: accruals, depreciation, corrections, reclassifications and opening balances. They are also where most bookkeeping errors and most audit questions come from, so each one needs to be right and explained.
 
@@ -17,6 +17,8 @@ A journal entry is the basic unit of the books: at least two lines, debits equal
 | Liability | Credit | Debit | Credit |
 | Equity | Credit | Debit | Credit |
 | Income | Credit | Debit | Credit |
+
+Contra accounts run the other way on purpose: accumulated depreciation sits with the assets but carries a credit balance, and owner drawings or dividends sit in equity with a debit balance.
 
 A quick test: cash coming in is a debit to the bank. Ask "where did it come from?" and that is the credit. Cash going out is a credit to the bank; "what did we get?" is the debit.
 

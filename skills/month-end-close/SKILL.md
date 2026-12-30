@@ -1,10 +1,10 @@
 ---
 name: month-end-close
-description: "Runs a month-end close for a small business as an ordered checklist with owners and dates: cut-off, reconciliations, adjustments, balance sheet review, reports, a short commentary and locking the period, so each month ends with numbers the owner can trust. Use when someone asks \"month-end close checklist\", \"close the books for the month\", \"how do I close the month\", \"monthly bookkeeping routine\", \"the month's numbers keep changing\", or wants a repeatable close process."
+description: "Runs a small business month-end close as an ordered checklist with owners and days: cut-off, reconciliations, accruals and other adjustments, balance sheet review, reports, a short commentary and locking the period, so each month ends with numbers the owner can trust. Use when someone asks for a \"month-end close checklist\", \"close the books for the month\", \"how do I close the month\", \"monthly bookkeeping checklist\", \"the month's numbers keep changing\", or wants a repeatable close process."
 license: MIT
 ---
 
-# Month-End Close
+# Month-End Close Checklist
 
 Closing the month means getting every transaction for the month into the books, checking the balances, making the adjustments, producing the reports and then stopping anyone from changing them. A close that runs the same way every month gets faster and catches more. A close that is "whenever the reports look about right" never really ends, and last month's profit keeps changing.
 
@@ -64,7 +64,7 @@ Run it in this order. Later steps depend on earlier ones.
 
 ## Cut-off
 
-The most common cause of a wrong month is timing. A sale delivered on the 31st and invoiced on the 2nd belongs to the old month. A bill dated the 28th that arrives on the 5th belongs to the old month. Decide a cut-off day for late documents (for example, anything arriving by the third business day is entered into the old month; later items are accrued or go to the new month) and use it every time.
+The most common cause of a wrong month is timing. On accrual basis, a sale delivered on the 31st and invoiced on the 2nd belongs to the old month. A bill dated the 28th that arrives on the 5th belongs to the old month. On cash basis, the date the money moved decides the month, so the bank statement is the cut-off. Decide a cut-off day for late documents (for example, anything arriving by the third business day is entered into the old month; later items are accrued or go to the new month) and use it every time.
 
 ## The commentary
 

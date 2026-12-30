@@ -1,10 +1,10 @@
 ---
 name: accruals-and-prepayments
-description: Puts income and expenses in the month they belong to by booking accruals for costs incurred but not yet billed, prepayments for costs paid in advance, and deferred income for money received before the work is done, with schedules and reversals that keep each month honest. Use when someone asks "accrue this expense", "prepaid insurance", "annual subscription paid upfront", "deferred revenue", "unbilled work", "accrual basis adjustments", or monthly profit jumps around for no real reason.
+description: "Puts income and costs in the month they belong to: accrued expenses for costs not yet billed, prepaid expenses for costs paid in advance, accrued income and deferred revenue, with schedules, monthly journal entries and reversals. Use when someone asks \"how to accrue an expense\", \"prepaid insurance journal entry\", \"annual subscription paid upfront\", \"deferred revenue\", \"unbilled work\", \"accrual adjustments at month end\", or monthly profit jumps around for no real reason."
 license: MIT
 ---
 
-# Accruals and Prepayments
+# Accruals, Prepaid Expenses and Deferred Revenue
 
 On cash basis, a year's insurance paid in January makes January look terrible and the other eleven months look great. Accrual adjustments fix that by putting each cost and each sale in the period it relates to. They only matter if the business reports on accrual basis, or the owner wants monthly results that mean something. This skill sets up the four common adjustments and the schedules that keep them under control.
 

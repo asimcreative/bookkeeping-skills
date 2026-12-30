@@ -1,10 +1,10 @@
 ---
 name: foreign-currency-transactions
-description: Records sales, bills, payments and bank accounts in foreign currencies, choosing the exchange rate source, booking realised gains and losses when invoices are paid, handling transfer fees and revaluing foreign balances at period end. Use when someone asks "how to record a foreign currency invoice", "exchange rate difference", "realised vs unrealised gain", "USD bank account in a GBP business", "the payment from abroad was short", "currency revaluation", or works with overseas customers or suppliers.
+description: "Records foreign currency invoices, bills, payments and bank accounts in the home currency: choosing a rate source, booking realised exchange gains and losses on payment, separating transfer fees, and revaluing open foreign balances at period end. Use when someone asks \"how to record a foreign currency invoice\", \"exchange rate difference\", \"realised vs unrealised gain\", \"USD bank account in a GBP business\", \"the payment from abroad was short\", \"currency revaluation\", or works with overseas customers or suppliers."
 license: MIT
 ---
 
-# Foreign Currency Transactions
+# Foreign Currency Transactions and Exchange Gains or Losses
 
 A business keeps its books in one home currency, but it may invoice customers abroad, pay foreign suppliers or hold a bank account in another currency. Every foreign amount has to be translated at some exchange rate, and the rate on the invoice date is rarely the rate on the payment date. That difference is a real gain or loss and has to be recorded, not buried in a fee account or left as a balance nobody can clear.
 
@@ -54,7 +54,7 @@ Foreign balances still open at month-end (unpaid invoices, unpaid bills, foreign
 - **Recording the foreign number as if it were home currency.** 1,000 of B entered as 1,000 of A. The most common and most damaging error.
 - **Changing the rate on an old invoice** to make the payment match. That hides the gain or loss and changes a past period.
 - **Mixing realised and unrealised** in one account. Use separate accounts or at least clear memos, so the accountant can see which is which.
-- **Card purchases in foreign currency.** The card statement shows the home amount charged, sometimes with a separate foreign transaction fee. Code the home amount and the fee separately; no revaluation is needed.
+- **Foreign purchases on a home-currency card.** The card statement shows the home amount charged, sometimes with a separate foreign transaction fee. Code the home amount and the fee separately; no revaluation is needed, because the card balance is already in home currency. A card billed in a foreign currency is a foreign balance and is treated like a foreign bank account.
 - **Marketplace payouts** converted by the platform at its own rate. Record the gross sale and fees from the payout report in the currency paid out, and note the platform's conversion.
 
 ## Check the result

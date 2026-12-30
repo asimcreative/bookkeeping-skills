@@ -1,10 +1,10 @@
 ---
 name: accounts-payable-workflow
-description: "Runs the bills side of the books: entering supplier bills with the right date and account, matching them to orders and receipts, scheduling payments, reconciling supplier statements and keeping the payables aging report true. Use when someone says \"enter these bills\", \"what do we owe suppliers\", \"supplier statement doesn't match\", \"accounts payable aging\", \"duplicate bill\", \"pay run\", or wants a clean payables process for a small business."
+description: "Runs accounts payable for a small business: entering supplier bills with the right date and account, catching duplicate and fake invoices, applying payments, reconciling supplier statements and keeping the AP aging report equal to the balance sheet. Use when someone says \"enter these bills\", \"what do we owe suppliers\", \"supplier statement doesn't match\", \"accounts payable aging report\", \"duplicate invoice\", \"supplier changed bank details\", \"prepare a pay run\", or wants a clean payables process."
 license: MIT
 ---
 
-# Accounts Payable Workflow
+# Accounts Payable Process for a Small Business
 
 Accounts payable is the list of what the business owes its suppliers right now. If bills are entered on time and payments are applied to them, the aging report tells the owner exactly what is due and when. If bills are skipped and payments are coded straight to expense, there is no list, late fees appear, and the month's expenses depend on when the owner happened to pay.
 

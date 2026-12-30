@@ -1,10 +1,10 @@
 ---
 name: balance-sheet-review
-description: Reviews a trial balance or balance sheet account by account, tying each balance to a statement, schedule or count, spotting wrong signs, stale balances, suspense and opening-balance leftovers, and producing a review file with findings and proposed fixes. Use when someone asks "review my balance sheet", "check the trial balance", "what is this balance", "suspense account", "opening balance equity", "negative balance in an asset account", or wants to know whether the books are really right before reporting.
+description: Reviews a balance sheet or trial balance account by account, tying each balance to a statement, schedule or count and flagging wrong signs, balances that never move, suspense and opening balance equity, with a findings list and proposed fixes. Use when someone asks "review my balance sheet", "check the trial balance", "what is this balance", "how to clear a suspense account", "opening balance equity", "negative balance in an asset account", or wants to know whether the books are right before reporting.
 license: MIT
 ---
 
-# Balance Sheet Review
+# Balance Sheet Review: Tie Every Account to Evidence
 
 The profit and loss tells a story; the balance sheet tells you whether the story is true. Every error in the books leaves a mark on some balance sheet account: an expense coded to an asset, a payment never applied, a loan that never shrinks. Reviewing each balance against independent evidence is the check that finds errors the profit figure hides.
 
@@ -38,11 +38,11 @@ The figures are hypothetical.
 
 ## What to look for
 
-- **Wrong sign.** An asset with a credit balance or a liability with a debit balance is almost always an error: an overdrawn bank is the main honest exception, and then it should be shown as a liability in reports.
+- **Wrong sign.** An asset with a credit balance or a liability with a debit balance is usually an error. Know the honest exceptions before flagging one. Contra accounts carry the opposite balance by design: accumulated depreciation and an allowance for doubtful debts are credits among the assets, and owner drawings or dividends are debits within equity. An overdrawn bank is a credit balance that should be shown as a liability in reports. A card or supplier account in debit is real only if the business overpaid or is owed a refund; otherwise look for a payment recorded twice.
 - **Balances that never move.** A loan balance the same every month means payments are going to expense. A "deposit paid" from three years ago may have been refunded already.
 - **Clearing and holding accounts not at zero.** Suspense, uncategorised, undeposited funds, processor clearing, payroll clearing. They exist to be emptied.
 - **Opening balance equity or similar.** Many packages create an account like this when balances are entered at setup. It should be closed into the proper equity accounts once setup is complete, as the accountant directs. A balance that keeps changing means someone is still entering opening balances.
-- **Retained earnings that changed during the year.** It should only change at the year-end rollover. A change mid-year means someone posted to a closed year or directly to retained earnings.
+- **Retained earnings that changed during the year.** Most software rolls the year's profit into it at year-end. Otherwise it should only move for entries the accountant directs, such as a prior-year adjustment or, in some setups, dividends. An unexplained change mid-year means someone posted to a closed year or directly to retained earnings.
 - **Owner or related-party balances** that are large or growing. Check they are classified as intended (drawings, loan to or from the owner), because tax treatment can differ a lot.
 - **Tax accounts that do not tie** to the tax reports or filed returns.
 - **Round numbers with no support.** "10,000.00" in an accrual or a loan with no document is a guess someone forgot about.

@@ -1,6 +1,6 @@
 ---
 name: credit-card-and-loan-reconciliation
-description: Reconciles business credit cards, lines of credit and loans to lender statements, splitting payments into principal and interest, handling card payments as transfers and catching personal charges, interest and fees that were never booked. Use when someone says "reconcile the credit card", "loan balance is wrong", "split loan payment into interest", "card statement doesn't match", "line of credit balance", or the liability accounts on the balance sheet look off.
+description: Reconciles business credit cards, lines of credit and loans to lender statements, splitting loan payments into principal and interest, recording card payments as transfers and catching personal charges, interest and fees never booked. Use when someone says "reconcile the credit card", "credit card statement doesn't match", "loan balance is wrong", "split a loan payment into principal and interest", "line of credit balance", or the liability accounts on the balance sheet look off.
 license: MIT
 ---
 

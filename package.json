@@ -2,7 +2,7 @@
   "name": "bookkeeping-skills",
   "version": "1.0.0",
   "private": true,
-  "description": "Agent skills for bookkeeping, bank reconciliation and month-end close",
+  "description": "Bookkeeping agent skills: bank reconciliation, month-end close, VAT",
   "type": "module",
   "license": "MIT",
   "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",

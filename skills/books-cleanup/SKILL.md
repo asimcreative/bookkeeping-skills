@@ -1,10 +1,10 @@
 ---
 name: books-cleanup
-description: "Plans and runs a catch-up or cleanup of books that are months behind or full of errors: scoping the damage, fixing opening balances, rebuilding from statements month by month, clearing suspense and duplicates, and handing back books that reconcile, without rewriting periods already filed. Use when someone says \"my books are a mess\", \"I'm a year behind on bookkeeping\", \"catch-up bookkeeping\", \"clean up my accounting file\", \"fix the previous bookkeeper's work\", \"nothing reconciles\", or the accountant has refused to use the books as they are."
+description: "Plans and runs catch-up bookkeeping or a cleanup of messy books: scoping the damage, anchoring to the last filed year, rebuilding month by month from statements, clearing suspense and duplicates and keeping a change log, without rewriting filed periods. Use when someone says \"my books are a mess\", \"I'm a year behind on bookkeeping\", \"catch-up bookkeeping\", \"clean up my accounting file\", \"fix the previous bookkeeper's work\", \"nothing reconciles\", or the accountant will not use the books as they are."
 license: MIT
 ---
 
-# Books Cleanup
+# Catch-Up Bookkeeping and Books Cleanup
 
 Messy books are common: a year of uncoded bank lines, reconciliations that were forced, a previous bookkeeper's shortcuts, two people entering the same bills. The temptation is to start fixing the first wrong thing you see. That creates new errors. A cleanup needs a scope, a fixed starting point that everyone trusts, and then a steady rebuild one month at a time.
 
