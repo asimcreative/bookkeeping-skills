@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/bookkeeping-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills are for bookkeeping process and education. They are not tax, legal or accounting advice. Tax rules, rates and record-keeping duties differ by country and change over time, so confirm them with the official source or a qualified accountant.
 
 ## Install
